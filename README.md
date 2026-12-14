@@ -19,7 +19,7 @@ Tworzę grafikę i strony WWW dla małych firm usługowych. Projektuję cenniki,
 | **Ile zapłacę za usługę?** Zmień typ auta i dodaj zabezpieczenie felg. Kalkulator od razu pokaże nową kwotę. | **Ile potrwa wizyta?** Wybierz „Włosy + broda”, żeby sprawdzić cenę, czas i przykładowe godziny wizyty. |
 | [Sprawdź wycenę ↗](https://ryft19.github.io/apex-detail/) · [Kod](https://github.com/ryft19/apex-detail) | [Wybierz usługę ↗](https://ryft19.github.io/form01-barber/) · [Kod](https://github.com/ryft19/form01-barber) |
 
-Wszystkie projekty są demonstracyjne i powstały z użyciem AI.
+Wszystkie przedstawione projekty są demonstracyjne.
 
 ## Masz pomysł na projekt?
 
